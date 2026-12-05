@@ -1,0 +1,22 @@
+{
+  "name": "alwasit",
+  "version": "1.0.0",
+  "description": "تطبيق الكود الوسيط لتحويل الأموال",
+  "license": "ISC",
+  "author": "أحمد فرج الله",
+  "type": "commonjs",
+  "main": "www/script.js",
+  "scripts": {
+    "test": "node tests/run.js && node tests/qr.js && node tests/prayer.js",
+    "serve": "node tools/serve-www.js",
+    "build:single": "node tools/build-single.js",
+    "android": "npx cap sync android",
+    "ios": "npx cap sync ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.5.1",
+    "@capacitor/cli": "^8.5.1",
+    "@capacitor/core": "^8.5.1",
+    "@capacitor/ios": "^8.5.2"
+  }
+}
